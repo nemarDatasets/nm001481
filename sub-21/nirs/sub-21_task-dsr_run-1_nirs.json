@@ -1,0 +1,14 @@
+{
+  "TaskName": "dsr",
+  "SamplingFrequency": 10.4167,
+  "NIRSChannelCount": 72,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 16,
+  "RecordingDuration": 485.76,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx Medizintechnik GmbH",
+  "ManufacturersModelName": "NIRScout 16x24",
+  "NIRSPlacementScheme": "montage according to the 10-5 system, with reference to AFz, AF3, AF4, AF7, AF8, C3, over frontal, motor, parietal (see README)",
+  "CapManufacturer": "EasyCap",
+  "SNIRFContainerNotes": "Optode positions are stored as NaN in the SNIRF probe: the conversion kept only positions stored inside the original recording files, and these carried none (earlier versions of these files held zeros, which are not positions). Positions kept elsewhere in the original release (for example probe or layout files) may still be recovered."
+}

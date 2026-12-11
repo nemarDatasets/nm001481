@@ -1,0 +1,22 @@
+{
+  "Name": "fnirs-montage: optode placements of nm000784 stated in its paper text (T7p)",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "geomd0 (fNIRS geometry lane)",
+      "Version": "geomd0_v13",
+      "Description": "Placements quoted from the dataset's own paper text / README; 10-05 names at standard_1005 template positions; coordinate tables in their stated space. T7p, heuristic. Raw files unchanged.",
+      "CodeManifestSHA256": "6486f7cdbba2aabb4a1b485a612bd26358109677ec6a7774200f04aba7e8c94d"
+    }
+  ],
+  "DatasetLinks": {
+    "raw": "../../"
+  },
+  "SourceDatasets": [
+    {
+      "URL": "bids:raw:",
+      "Version": "b79a39d3892c900b19951178f5012d3ca135a797"
+    }
+  ]
+}

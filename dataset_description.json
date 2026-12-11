@@ -1,0 +1,46 @@
+{
+  "Name": "Working memory, discrimination, word generation",
+  "BIDSVersion": "1.10.0",
+  "DatasetType": "raw",
+  "License": "CC-BY-4.0",
+  "Authors": [
+    "Jaeyoung Shin",
+    "Alexander von Lühmann",
+    "Do-Won Kim",
+    "Jan Mehnert",
+    "Han-Jeong Hwang",
+    "Klaus‐Robert Müller"
+  ],
+  "ReferencesAndLinks": [
+    "https://doc.ml.tu-berlin.de/simultaneous_EEG_NIRS/",
+    "https://doi.org/10.1038/sdata.2018.3"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Version": "b6e879d565",
+      "CodeURL": "https://github.com/nemarDatasets/nm000784/tree/main/code",
+      "Description": "Conversion of the public release to BIDS-NIRS"
+    }
+  ],
+  "SourceDatasets": [
+    {
+      "URL": "https://doc.ml.tu-berlin.de/simultaneous_EEG_NIRS/",
+      "DOI": "10.14279/depositonce-5830.2",
+      "Version": "1"
+    }
+  ],
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1038/sdata.2018.3).",
+  "EthicsApprovals": [
+    "was approved by the Ethics Committee of the Institute of Psychology and Ergonomics, Berlin Institute of Technology (approval number: SH_01_20150330) Berlin Institute of Technology (approval number: SH_01_20150330)"
+  ],
+  "Funding": [
+    "National Research Foundation of Korea (NRF) (Basic Science Research Program; NRF-2015R1C1A1A02037032)",
+    "Ministry of Science, ICT & Future Planning",
+    "Institute for Information & communications Technology Promotion (IITP) (No. 2017-0-00451)",
+    "Korea government (MSIT)",
+    "Brain Korea 21 PLUS Program",
+    "BIMoS graduate school of Berlin Institute of Technology"
+  ],
+  "Version": "1.0.0"
+}
