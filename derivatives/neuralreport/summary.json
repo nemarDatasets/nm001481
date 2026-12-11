@@ -1,0 +1,8 @@
+{
+  "qc_passed": true,
+  "dataset_title": "Working memory, discrimination, word generation",
+  "modality": "nirs",
+  "n_subjects": 26,
+  "n_recordings": 234,
+  "recording_hours": 40.159252
+}
