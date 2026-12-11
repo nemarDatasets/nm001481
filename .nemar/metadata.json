@@ -1,0 +1,101 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Jaeyoung Shin": {},
+    "Alexander von Lühmann": {},
+    "Do-Won Kim": {},
+    "Jan Mehnert": {},
+    "Han-Jeong Hwang": {},
+    "Klaus‐Robert Müller": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.14279/depositonce-5830.2",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.1038/sdata.2018.3",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001481",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001481",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "funding_references": [
+    {
+      "funder_name": "Ministry of Science, ICT & Future Planning"
+    },
+    {
+      "funder_name": "Korea government (MSIT)"
+    },
+    {
+      "funder_name": "Brain Korea 21 PLUS Program"
+    },
+    {
+      "funder_name": "BIMoS graduate school of Berlin Institute of Technology"
+    },
+    {
+      "funder_name": "National Research Foundation of Korea",
+      "award_number": "NRF-2015R1C1A1A02037032",
+      "award_title": "Basic Science Research Program"
+    },
+    {
+      "funder_name": "Institute for Information & communications Technology Promotion (IITP)",
+      "award_number": "2017-0-00451"
+    }
+  ],
+  "title": "Working memory, discrimination, word generation",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "885 MB (235 files)"
+  ],
+  "formats": [
+    ".html",
+    ".json",
+    ".md",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "A BIDS-NIRS conversion of an open-access dataset with simultaneous fNIRS (and EEG in the original release) recordings from 26 healthy participants performing three cognitive tasks: n-back working memory, discrimination/selection response, and word generation. The deposit contains 234 NIRx-derived SNIRF recordings (16 sources, 16 detectors, 36 channels, 760/850 nm) with event markers. It is a preserving conversion of the TU Berlin public release.",
+  "methods_description": "fNIRS was recorded with a NIRScout system (16 sources, 16 detectors, 36 channels, 10.4 Hz, wavelengths 760 and 850 nm) using a 10-5 system montage over frontal, motor, parietal and occipital regions. Participants performed n-back, discrimination/selection response and word generation tasks, with 9 runs each. NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "working memory"
+    },
+    {
+      "term": "word generation"
+    },
+    {
+      "term": "discrimination task"
+    },
+    {
+      "term": "EEG-NIRS"
+    },
+    {
+      "term": "SNIRF"
+    }
+  ],
+  "source_hash": "00dda9570134640b236e223766e43e0df5bb470264d21288f9b91e173337348e"
+}
