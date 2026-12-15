@@ -1,6 +1,11 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "Simultaneous Acquisition of EEG and NIRS during Cognitive Tasks for an Open Access Dataset",
+  "description": "This dataset provides simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 26 healthy participants performing three cognitive tasks: n-back, discrimination/selection response (DSR), and word generation (WG). Data were recorded with an NIRScout system (16 sources, 16 detectors, 36 channels, wavelengths 760 and 850 nm) and are provided here as a BIDS-NIRS (SNIRF) conversion of the public TU Berlin release. The dataset supports research on hybrid EEG-NIRS brain-computer interfaces and multimodal neuroimaging.",
+  "methods_description": "NIRx continuous-wave fNIRS (NIRScout, 16 sources, 16 detectors, 36 channels, 10.4 Hz, 760/850 nm) was recorded simultaneously with EEG during n-back, DSR and word generation tasks. Original NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Jaeyoung Shin": {},
     "Alexander von Lühmann": {},
@@ -9,6 +14,29 @@
     "Han-Jeong Hwang": {},
     "Klaus‐Robert Müller": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "near-infrared spectroscopy"
+    },
+    {
+      "term": "cognitive tasks"
+    },
+    {
+      "term": "n-back"
+    },
+    {
+      "term": "word generation"
+    },
+    {
+      "term": "brain-computer interface"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.14279/depositonce-5830.2",
@@ -54,14 +82,11 @@
       "award_number": "2017-0-00451"
     }
   ],
-  "title": "Simultaneous Acquisition of EEG and NIRS during Cognitive Tasks for an Open Access Dataset",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
     "885 MB (235 files)"
   ],
@@ -72,30 +97,5 @@
     ".snirf",
     ".tsv"
   ],
-  "description": "A BIDS-NIRS conversion of an open-access dataset with simultaneous fNIRS (and EEG in the original release) recordings from 26 healthy participants performing three cognitive tasks: n-back working memory, discrimination/selection response, and word generation. The deposit contains 234 NIRx-derived SNIRF recordings (16 sources, 16 detectors, 36 channels, 760/850 nm) with event markers. It is a preserving conversion of the TU Berlin public release.",
-  "methods_description": "fNIRS was recorded with a NIRScout system (16 sources, 16 detectors, 36 channels, 10.4 Hz, wavelengths 760 and 850 nm) using a 10-5 system montage over frontal, motor, parietal and occipital regions. Participants performed n-back, discrimination/selection response and word generation tasks, with 9 runs each. NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "near-infrared spectroscopy"
-    },
-    {
-      "term": "working memory"
-    },
-    {
-      "term": "word generation"
-    },
-    {
-      "term": "discrimination task"
-    },
-    {
-      "term": "EEG-NIRS"
-    },
-    {
-      "term": "SNIRF"
-    }
-  ],
-  "source_hash": "00dda9570134640b236e223766e43e0df5bb470264d21288f9b91e173337348e"
+  "source_hash": "3f13145332254bc143ca2e437b35bc786d08eb07b1beb6e25799f0274b7478bf"
 }
