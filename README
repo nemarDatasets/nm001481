@@ -1,8 +1,8 @@
-# Working memory, discrimination, word generation
+# Simultaneous Acquisition of EEG and NIRS during Cognitive Tasks for an Open Access Dataset
 
 ## What this dataset is
 
-BIDS (raw) fNIRS dataset: Working memory, discrimination, word generation. This deposit contains 26 participant(s); 234 SNIRF recording(s); task(s): dsr, nback, wg. Source record: https://doc.ml.tu-berlin.de/simultaneous_EEG_NIRS/.
+BIDS (raw) fNIRS dataset: Simultaneous Acquisition of EEG and NIRS during Cognitive Tasks for an Open Access Dataset. This deposit contains 26 participant(s); 234 SNIRF recording(s); task(s): dsr, nback, wg. Source record: https://doc.ml.tu-berlin.de/simultaneous_EEG_NIRS/.
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1038%2Fsdata.2018.3-blue)](https://doi.org/10.1038/sdata.2018.3)
 
 NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). Please cite the original release.
@@ -10,7 +10,7 @@ NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SN
 
 ## Citation and contact
 
-Jaeyoung Shin, Alexander von Lühmann, Do-Won Kim, Jan Mehnert, Han-Jeong Hwang, Klaus‐Robert Müller. "Working memory, discrimination, word generation". https://doc.ml.tu-berlin.de/simultaneous_EEG_NIRS/. This deposit is a preserving BIDS structure BIDS conversion of that release.
+Jaeyoung Shin, Alexander von Lühmann, Do-Won Kim, Jan Mehnert, Han-Jeong Hwang, Klaus‐Robert Müller. "Simultaneous Acquisition of EEG and NIRS during Cognitive Tasks for an Open Access Dataset". https://doc.ml.tu-berlin.de/simultaneous_EEG_NIRS/. This deposit is a preserving BIDS structure BIDS conversion of that release.
 
 ## Source
 

@@ -1,5 +1,5 @@
 {
-  "Name": "NeuralReport QC: Working memory, discrimination, word generation",
+  "Name": "NeuralReport QC: Simultaneous Acquisition of EEG and NIRS during Cognitive Tasks for an Open Access Dataset",
   "BIDSVersion": "1.9.0",
   "DatasetType": "derivative"
 }

@@ -1,4 +1,4 @@
-# NeuralReport QC Summary: Working memory, discrimination, word generation
+# NeuralReport QC Summary: Simultaneous Acquisition of EEG and NIRS during Cognitive Tasks for an Open Access Dataset
 
 - Modality: `nirs`
 - Participants: `26`

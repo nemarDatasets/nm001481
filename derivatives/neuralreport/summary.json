@@ -1,6 +1,6 @@
 {
   "qc_passed": true,
-  "dataset_title": "Working memory, discrimination, word generation",
+  "dataset_title": "Simultaneous Acquisition of EEG and NIRS during Cognitive Tasks for an Open Access Dataset",
   "modality": "nirs",
   "n_subjects": 26,
   "n_recordings": 234,
