@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Simultaneous Acquisition of EEG and NIRS during Cognitive Tasks for an Open Access Dataset",
-  "description": "This dataset provides simultaneous EEG and functional near-infrared spectroscopy (fNIRS) recordings from 26 healthy right-handed participants performing three cognitive tasks: n-back, discrimination/selection response (DSR), and word generation (WG). Recordings were acquired with a NIRx NIRScout system (760 and 850 nm) alongside EEG. This copy is a BIDS-NIRS (SNIRF) conversion of the NIRS portion of the public TU Berlin release, comprising 234 recordings.",
-  "methods_description": "fNIRS was recorded with a NIRScout system using 16 sources and 16 detectors (36 channels, about 10.4 Hz, wavelengths 760 and 850 nm) placed according to the 10-5 system over frontal, motor, parietal and occipital regions. Each of 26 participants completed 9 runs spanning n-back, DSR and WG tasks. NIRx exports were converted to SNIRF 1.1 without filtering or resampling.",
+  "description": "This dataset contains simultaneous EEG and functional near-infrared spectroscopy (NIRS) recordings from 26 healthy participants performing three cognitive tasks: n-back, discrimination/selection response (DSR), and word generation (WG). NIRS was acquired with a NIRScout system (16 sources, 16 detectors, 36 channels, 760/850 nm). This copy is a BIDS-NIRS (SNIRF) conversion of the public TU Berlin release.",
+  "methods_description": "NIRS data were recorded with a NIRx NIRScout system (16 sources, 16 detectors, 36 channels, 760 and 850 nm, about 10.4 Hz) using a 10-5 system montage over frontal, motor, parietal and occipital regions. Each participant completed n-back, DSR and word generation tasks. Raw NIRx files were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,13 +19,10 @@
       "term": "fNIRS"
     },
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "Near-infrared spectroscopy"
     },
     {
       "term": "n-back"
@@ -34,10 +31,12 @@
       "term": "word generation"
     },
     {
-      "term": "multimodal neuroimaging"
+      "term": "cognitive tasks"
     },
     {
-      "term": "cognitive tasks"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     }
   ],
   "related_identifiers": [
@@ -101,5 +100,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "6270649c25c1065155418e517187885a35e63f61b366f9a7465aa9158c7e678d"
+  "source_hash": "c55ac09d0694eda5250b3322ddd476fbd9f76f9ea01601aa3aebf94c92cc7c27"
 }
