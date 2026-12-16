@@ -69,14 +69,11 @@ Jaeyoung Shin, Alexander von Lühmann, Do-Won Kim, Jan Mehnert, Han-Jeong Hwang,
 
 ## Source data, code and quality checks (version 1.0.3)
 
-- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
-- code/qc/: unit check OK; channel layout CONSISTENT, 18 outlier recordings.
 
 ## Paper and verification
 
 - Data descriptor: Jaeyoung Shin (first author) (2018). Simultaneous acquisition of EEG and NIRS during cognitive tasks for an open access dataset. Scientific Data. https://doi.org/10.1038/sdata.2018.3
 - Association with this dataset: confirmed (data statement: data descriptor of the TU Berlin open-access EEG+NIRS dataset (landing page doc.ml.tu-berlin.de/simultaneous_EEG_NIRS) / deposit ReferencesAndLi [...]; N: 26 healthy participants / deposit 26 sub-* folders, 234 snirf (9 runs each); task: n-back, discrimination/selection response (DSR), word generation (WG) / deposit TaskName nback 78, dsr 78, wg 78; device: NIRScout, 16 sources / 16 detectors, 36 channels, 10.4 Hz / deposit NIRScout 16x24; 16 sources, 16 detectors; 36 pairs; 10.4167 Hz; 760/850; authors: Jaeyoung Shin, von Lühmann, Kim, Mehnert, Hwang, Müller / deposit same six authors).
-- Checked against this deposit at commit 6e8a934b4017 (match in code/paper_match/match.json; every fact with deposit value, paper value, verdict, quote and source/page in code/paper_match/MATCH.md).
 - Agrees (7): device.make (NIRx); device.model (NIRScout); device.sampling_rate_hz (10.4); placement.n_sources (16); placement.n_detectors (16); placement.n_channels (36); participants.n (26).
 - Filled in from the data descriptor (3): CapManufacturer = EasyCap in *_nirs.json (234 files) (doi:10.1038/sdata.2018.3, page 4, paragraph 16); NIRSPlacementScheme = montage according to the 10-5 system, with reference to AFz, AF3, AF4, AF7, AF8, C3, over frontal, motor, parietal (see [...] in *_nirs.json (234 files) (doi:10.1038/sdata.2018.3, page 4, paragraph 17; rule: descriptive); EthicsApprovals = was approved by the Ethics Committee of the Institute of Psychology and Ergonomics, Berlin Institute of Technology (appr [...] in dataset_description.json (doi:10.1038/sdata.2018.3, page 3, paragraph 9).
 - Stated by the data descriptor, not in the BIDS metadata of this deposit (documented in MATCH.md, not written into data or participant files) (7): placement.sd_distance_mm (30); placement.regions (frontal, motor, parietal, occipital); participants.age_mean (26.1); participants.age_sd (3.5); participants.age_range (17, 33); participants.age_unit (years); participants.population (adults).
