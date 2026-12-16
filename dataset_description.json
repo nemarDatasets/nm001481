@@ -5,11 +5,11 @@
   "License": "CC-BY-4.0",
   "Authors": [
     "Jaeyoung Shin",
-    "Alexander von L\u00fchmann",
+    "Alexander von Lühmann",
     "Do-Won Kim",
     "Jan Mehnert",
     "Han-Jeong Hwang",
-    "Klaus\u2010Robert M\u00fcller"
+    "Klaus‐Robert Müller"
   ],
   "ReferencesAndLinks": [
     "https://doc.ml.tu-berlin.de/simultaneous_EEG_NIRS/",
@@ -42,5 +42,6 @@
     "Brain Korea 21 PLUS Program",
     "BIMoS graduate school of Berlin Institute of Technology"
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.2",
+  "DatasetDOI": "10.82901/nemar.nm001481"
 }
